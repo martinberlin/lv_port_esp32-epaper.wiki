@@ -8,11 +8,11 @@ After pulling this repository and it's submodules:
 
 ### Repository and components branches
 
-After that make sure that this repository is on **develop** branch and that: 
+After that make sure that this repository is on **master** branch and that: 
 
 components/lvgl branch: release/v7
 
-All others should use master. 
+All others should use master. Keep this main repository in **develop** branch only for untested /unestable tests.
 
 NOTE: I commited in last update the right branches for the components. But just to make sure, I will leave the comment, since with latest v8 version of LVGL it won't work yet.
 
