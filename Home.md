@@ -40,6 +40,9 @@ Component config -> E-paper driver (Both options to LILYGO 4.7 in)
 Component config -> LVVGL TFT/Epaper Display -> Controller model -> EPDIY_GENERIC
 Component config -> Touch controller: L58 (PINS already set as default for LILYGO EPD47)
 ```
+Shortcut with preselected options, copy a predefined sdkconfig from config-examples folder:
+
+>cp config-examples/parallel-1strun-sdkconfig sdkconfig
 
 That should be all. Then there are another options to control what demo widgets you want to render. But you can experiment with those later. 
 
