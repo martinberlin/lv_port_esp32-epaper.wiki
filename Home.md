@@ -1,0 +1,45 @@
+Welcome to the lv_port_esp32-epaper wiki
+
+The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epd_driver EPDiy) and a touch driver (L58)
+
+After pulling this repository and it's submodules:
+git submodule update --remote --merge
+
+### Repository and components branches
+
+After that make sure that this repository is on **develop** branch and that: 
+
+components/lvgl branch: release/v7
+All others should use master.
+
+
+Update manually the components/lvgl/CMakeLists.txt
+
+And add REQUIRES "CalEPD"
+
+```
+@@ -4,6 +4,7 @@ file(GLOB_RECURSE SOURCES src/*.c)
+ 
+ idf_component_register(SRCS ${SOURCES}
+                        INCLUDE_DIRS . src
++                       REQUIRES "CalEPD"
+                        REQUIRES main)
+```
+
+Sorry but I refuse to make a fork just to add one line!
+
+After that make sure to run:  idf.py menuconfig
+
+And select:
+
+Component config -> E-paper driver (Both options to LILYGO 4.7 in)
+Component config -> LVVGL TFT/Epaper Display -> Controller model -> EPDIY_GENERIC
+Component config -> Touch controller: L58 (PINS already set as default for LILYGO EPD47)
+
+That should be all. Then there are another options to control what demo widgets you want to render. But you can experiment with those later. 
+
+Make sure the right target is selected: idf.py set-target esp32
+idf.py flash monitor
+
+
+
