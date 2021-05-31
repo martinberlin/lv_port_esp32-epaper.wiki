@@ -10,7 +10,9 @@ git submodule update --remote --merge
 After that make sure that this repository is on **develop** branch and that: 
 
 components/lvgl branch: release/v7
+
 All others should use master. 
+
 NOTE: I commited in last update the right branches for the components. But just to make sure, I will leave the comment, since with latest v8 version of LVGL it won't work yet.
 
 IMPORTANT: Update manually the components/lvgl/CMakeLists.txt
