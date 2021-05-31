@@ -49,6 +49,7 @@ That should be all. Then there are another options to control what demo widgets 
 Make sure the right target is selected: 
 
 >idf.py set-target esp32
+
 >idf.py flash monitor
 
 
