@@ -3,7 +3,8 @@ Welcome to the lv_port_esp32-epaper wiki
 The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epd_driver EPDiy) and a touch driver (L58)
 
 After pulling this repository and it's submodules:
-git submodule update --remote --merge
+
+**git clone --recursive -j8 https://github.com/martinberlin/lv_port_esp32-epaper.git**
 
 ### Repository and components branches
 
