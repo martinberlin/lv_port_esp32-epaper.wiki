@@ -46,8 +46,10 @@ Shortcut with preselected options, copy a predefined sdkconfig from config-examp
 
 That should be all. Then there are another options to control what demo widgets you want to render. But you can experiment with those later. 
 
-Make sure the right target is selected: idf.py set-target esp32
-idf.py flash monitor
+Make sure the right target is selected: 
+
+>idf.py set-target esp32
+>idf.py flash monitor
 
 
 
