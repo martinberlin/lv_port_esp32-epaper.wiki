@@ -6,6 +6,8 @@ After pulling this repository and it's submodules:
 
 **git clone --recursive -j8 https://github.com/martinberlin/lv_port_esp32-epaper.git**
 
+**[Proof-of-concept VIDEO](https://twitter.com/martinfasani/status/1399742301010808838)**
+
 ### Repository and components branches
 
 After that make sure that this repository is on **master** branch and that: 
