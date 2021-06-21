@@ -23,14 +23,22 @@ IMPORTANT: Update manually the components/lvgl/CMakeLists.txt
 And add REQUIRES "CalEPD"
 
 ```
-@@ -4,6 +4,7 @@ file(GLOB_RECURSE SOURCES src/*.c)
- 
  idf_component_register(SRCS ${SOURCES}
                         INCLUDE_DIRS . src
 +                       REQUIRES "CalEPD"
                         REQUIRES main)
 ```
 
+Now if you want to use only parallel epapers, you can include just epdiy:
+
+```
+ idf_component_register(SRCS ${SOURCES}
+                        INCLUDE_DIRS . src
++                       REQUIRES "epd_driver"
+                        REQUIRES main)
+```
+
+(I call it epd_driver but of course you can link it as a submodule with epdiy or any meaningful name)
 Sorry but I refuse to make a fork just to add one line!
 
 After that make sure to run:  idf.py menuconfig
