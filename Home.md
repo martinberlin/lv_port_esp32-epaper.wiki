@@ -6,7 +6,11 @@ After pulling this repository and it's submodules:
 
 **git clone --recursive -j8 https://github.com/martinberlin/lv_port_esp32-epaper.git**
 
+#### Some videos to see LVGL on parallel epaper in action
+
 **[Proof-of-concept VIDEO](https://twitter.com/martinfasani/status/1399742301010808838)**
+
+**[Video of LVGL sliders controlling MESH-Lamps with ESP32](https://twitter.com/martinfasani/status/1408147706120491008)**
 
 ### Repository and components branches
 
