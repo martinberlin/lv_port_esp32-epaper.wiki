@@ -51,7 +51,7 @@ And select:
 
 ```
 Component config -> E-paper driver (Both options to LILYGO 4.7 in)
-Component config -> LVVGL TFT/Epaper Display -> Controller model -> EPDIY_GENERIC
+Component config -> LVGL TFT/Epaper Display -> Controller model -> EPDIY_GENERIC
 Component config -> Touch controller: L58 (PINS already set as default for LILYGO EPD47)
 ```
 Shortcut with preselected options, copy a predefined sdkconfig from config-examples folder:
