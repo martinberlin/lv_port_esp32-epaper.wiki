@@ -7,7 +7,7 @@ Using epdiy v7 PCB board don't forget to set your target to the right MCU:
     idf.py set-target esp32s3
 
 Please all also check to speed up at maximum speed the CPU and check the optimizations recommended in the epdiy wiki section (PSRAM cache line size to 64 bytes is important)
-On the latest update to this repository we've been working together with [https://github.com/bitbank2/](Larry Bank) where he added his expert knowledge in optimizing for fast drawing. 
+On the latest update to this repository we've been working together with (Larry Bank)[https://github.com/bitbank2/]. He added his expert knowledge in optimizing for fast drawing, taking in account performance and speed, to avoid multiple partial refreshes when you use epaper displays. 
 
 [Kaleido color update using DU mode (8 colors)](https://github.com/martinberlin/lvgl_epaper_drivers/commit/58d5febe70db18127551843c2ec440ef1d8bda77)
 
@@ -38,3 +38,9 @@ idf_component_register(SRCS
   epaper_demo.cpp
 INCLUDE_DIRS ${LVGL_INCLUDE_DIRS}
 ```
+
+Work in progress. Still pending:
+
+- Many optimizations
+- Performance tuning
+- epdiy tuning and switch to work with a 1BPP framebuffer since we choose not to use GC16 mode (Only monochrome mode)
