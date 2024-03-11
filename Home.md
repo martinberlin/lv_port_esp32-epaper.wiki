@@ -4,7 +4,7 @@ The mission is to try LVGL with ESP32 epaper displays. We made some updates and 
 
 After pulling this repository and it's submodules:
 
-**git clone --recursive -j8 https://github.com/martinberlin/lv_port_esp32-epaper.git**
+**git clone --recursive https://github.com/martinberlin/lv_port_esp32-epaper.git**
 
 #### Some videos to see LVGL on parallel epaper in action
 
