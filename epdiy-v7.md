@@ -24,3 +24,13 @@ Maximal horizontal resolution: WIDTH of your panel
 Maximal vertical resolution  : HEIGHT of your panel
 Color depth to RGB232
 
+## Select example to run
+
+in **main/CMakeLists.txt **  epaper_demo.cpp is a good start.
+
+```
+idf_component_register(SRCS 
+   #main.cpp
+  epaper_demo.cpp
+INCLUDE_DIRS ${LVGL_INCLUDE_DIRS}
+```
