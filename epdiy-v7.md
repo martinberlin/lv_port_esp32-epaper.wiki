@@ -1,3 +1,7 @@
+Do not forget this repository has submodule components, please:
+
+    git clone --recursive https://github.com/martinberlin/lv_port_esp32-epaper.git
+
 Using epdiy v7 PCB board don't forget to set your target to the right MCU: 
 
     idf.py set-target esp32s3
