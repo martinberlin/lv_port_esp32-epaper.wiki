@@ -2,6 +2,11 @@ Do not forget this repository has submodule components, please:
 
     git clone --recursive https://github.com/martinberlin/lv_port_esp32-epaper.git
 
+FIX: Should be corrected and removed from here
+Remove this component from CalEPD CMakeLists
+components/CalEPD/CMakeLists.txt:87:                    REQUIRES "FT6X36-IDF"
+
+
 Using epdiy v7 PCB board don't forget to set your target to the right MCU: 
 
     idf.py set-target esp32s3
