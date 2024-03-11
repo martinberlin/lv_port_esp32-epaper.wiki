@@ -30,7 +30,7 @@ Color depth to RGB232
 
 ## Select example to run
 
-in **main/CMakeLists.txt **  epaper_demo.cpp is a good start.
+in **main/CMakeLists.txt**  epaper_demo.cpp is a good start.
 
 ```
 idf_component_register(SRCS 
