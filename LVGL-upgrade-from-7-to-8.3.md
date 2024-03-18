@@ -24,3 +24,11 @@ lv_disp_draw_buf_init(&draw_buf, buf1, NULL, BUFSIZE);
 
 After upgrading LVGL component to 8.3 multiple errors raised:
 https://github.com/adafruit/Adafruit_LvGL_Glue/issues/2 Partly solved enabling user_data but also there are many others in the examples itself that need to be corrected line-by-line (Due to IDF >= 5 being picky with INT types Ex. **printf** and derivatives)
+
+> [Setting resolution](https://forum.lvgl.io/t/set-resolution-at-runtime/310): In v8.3 the VER_MAX HOR_MAX resolution is not anymore in the menuconfig area and it can be set directly in lv_conf or dynamically
+
+```c
+  /*Set the resolution of the display*/
+    disp_drv.hor_res = LV_HOR_RES_MAX;
+    disp_drv.ver_res = LV_VER_RES_MAX;
+```
