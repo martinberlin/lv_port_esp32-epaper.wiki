@@ -10,8 +10,8 @@ printf("LVGL version %d.%d\n\n", LVGL_VERSION_MAJOR, LVGL_VERSION_MINOR);
 
 ```c
 static lv_disp_draw_buf_t draw_buf;
-static lv_color_t buf1[screenWidth * 113];
-lv_disp_draw_buf_init(&draw_buf, buf1, NULL, screenWidth * 113);
+static lv_color_t buf1[BUFSIZE];
+lv_disp_draw_buf_init(&draw_buf, buf1, NULL, BUFSIZE);
 /*Initialize the display*/
   static lv_disp_drv_t disp_drv;
   lv_disp_drv_init(&disp_drv);
