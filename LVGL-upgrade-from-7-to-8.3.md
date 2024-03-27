@@ -32,3 +32,9 @@ https://github.com/adafruit/Adafruit_LvGL_Glue/issues/2 Partly solved enabling u
     disp_drv.hor_res = LV_HOR_RES_MAX;
     disp_drv.ver_res = LV_VER_RES_MAX;
 ```
+
+
+Check Lanistor take to make it faster using a mutex:
+https://github.com/flickerlist/lvgl_epaper_drivers/blob/release/monochrome/lvgl_tft/epdiy_epaper.cpp
+
+[more details will come later]
