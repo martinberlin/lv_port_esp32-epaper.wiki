@@ -1,5 +1,14 @@
 In this WiKi section I will add some Notes, errors and tips that I've got searching in the [from LVGL 7 to 8.3](https://github.com/martinberlin/lv_port_esp32-epaper/issues/12) (Issue 12)
 
+## How to test this
+
+clone this repository using branch lvgl-83
+https://github.com/martinberlin/lv_port_esp32-epaper/tree/12/lvgl-83 (And updating all submodules to latest stand)
+
+ git submodule update --recursive --remote
+
+Only thing pending is to correct examples since they need some minor alterations so they compile in ESP-IDF 5.1 will check in the next iteration to fork also *lv_examples*
+
 > How to print LVGL version
 
 ```c
