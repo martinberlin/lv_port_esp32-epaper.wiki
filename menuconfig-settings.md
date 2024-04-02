@@ -24,3 +24,7 @@ Taking a look at how it's defined currently in the lvgl_epaper_drivers component
 _**epdiy_epaper.cpp**_   -> Kaleido (Model SC1452)
 
 At the moment there is not a switch in the menuconfig to use this 2 different epaper setup drivers. Please rename it until we have a solid version. It's certainly not a great idea to use a conditional to check if it's color or monochrome every-time the callback functions are called.
+
+IMPORTANT!  No matter what epdiy version of driver you use, make sure that the right display is initialized:
+
+     epd_init(&epd_board_v7, &MY_EPD_DISPLAY, EPD_LUT_64K);
