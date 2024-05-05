@@ -1,6 +1,7 @@
 Welcome to the lv_port_esp32-epaper wiki
 
-The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epd_driver EPDiy) and a touch driver (L58)
+The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epd_driver EPDiy) and a touch driver (L58) but in this latest update to LVGL 8 this is focused primarily in using a Kindle paperwhite1 display ED060XC3 with TMA445 touch driver (Cypress)
+
 
 After pulling this repository and it's submodules:
 
@@ -11,6 +12,19 @@ After pulling this repository and it's submodules:
 **[Proof-of-concept VIDEO](https://twitter.com/martinfasani/status/1399742301010808838)**
 
 **[Video of LVGL sliders controlling MESH-Lamps with ESP32](https://twitter.com/martinfasani/status/1408147706120491008)**
+
+### Small fix to avoid forking LVGL
+
+![update from read_cb function](https://github.com/martinberlin/lv_port_esp32-epaper/assets/2692928/5555c319-9f4a-4c4b-9c0d-d3f5fd8f5886)
+
+```C
+/**< Function pointer to read input device data.*/
+    void (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
+    // Just update it to: 
+    bool (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
+```
+
+
 
 ### Repository and components branches
 
