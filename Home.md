@@ -24,7 +24,9 @@ After pulling this repository and it's submodules:
     bool (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
 ```
 
+### Hardware
 
+Boards ready to drive Kindle displays ED060XC3 https://www.tindie.com/search/?q=kindle the one at half the price does not have TMA445 touch connectors. It’s easy to add a 8 pin adapter to existing GPIO headers and connect the touch though if you want to go for the first revision 1.0 of the PCB
 
 ### Repository and components branches
 
