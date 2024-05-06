@@ -1,6 +1,6 @@
 Welcome to the lv_port_esp32-epaper wiki
 
-The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epd_driver EPDiy) and a touch driver (L58) but in this latest update to LVGL 8 this is focused primarily in using a Kindle paperwhite1 display ED060XC3 with TMA445 touch driver (Cypress)
+The mission is to try LVGL with ESP32 epaper displays. We made some updates and added a parallel driver (epdiy) and in this latest update to LVGL 8 this is focused primarily in using a Kindle paperwhite1 display ED060XC3 with TMA445 touch driver (Cypress)
 
 
 After pulling this repository and it's submodules:
