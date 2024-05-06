@@ -58,6 +58,10 @@ Now if you want to use only parallel epapers, you can include just epdiy:
                         REQUIRES main)
 ```
 
+Please note that this part is obsolete and needs an update.
+Also L58 touch from Lilygo was deprecated from the main branch and if you need it you should add it as a git submodule in **components** folder:
+ https://github.com/martinberlin/FT6X36-IDF
+
 (I call it epd_driver but of course you can link it as a submodule with epdiy or any meaningful name)
 Sorry but I refuse to make a fork just to add one line!
 
