@@ -18,7 +18,8 @@ But there are 2 versions:
 1. TMA340 for this one we reverse engineered the touch
 2. TMA445 this one even-though the LVGL touch driver has this name, does not work yet. Sorry for the naming I initially though it was only one touch.
 
-Make sure if you have a Kindle display that the touch is that model. Just remove that QR code from the top of the chip and check the chip:
+Make sure if you have a Kindle display that the touch is that model. Just remove that QR code from the top of the chip and check the label:
+
 ![TMA340](https://pbs.twimg.com/media/GNarsB2XcAAW8O8?format=jpg&name=small)
 
 ## DEMO VIDEO
