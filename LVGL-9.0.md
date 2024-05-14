@@ -9,3 +9,7 @@ Since @bwhitman added the LV_COLOR_FORMAT_RGB332 that is missing so far in versi
 
 That should do it. Should pull the repo in the **16/lvgl-90** branch and also additionally related drivers:
 https://github.com/martinberlin/lvgl_epaper_drivers/tree/lvgl-v9
+
+## DEMO VIDEO
+
+https://twitter.com/martinfasani/status/1790353298282733703
