@@ -1,0 +1,4 @@
+For this v9 of LVGL I'm using this fork:
+git submodule add https://github.com/bwhitman/lvgl.git components/lvgl (In branch: **tulip**)
+
+Since @bwhitman added the LV_COLOR_FORMAT_RGB332 that is missing so far in version 9 of LVGL.
