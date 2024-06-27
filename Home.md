@@ -13,17 +13,6 @@ After pulling this repository and it's submodules:
 
 **[Video of LVGL sliders controlling MESH-Lamps with ESP32](https://twitter.com/martinfasani/status/1408147706120491008)**
 
-### Small fix to avoid forking LVGL
-
-![update from read_cb function](https://github.com/martinberlin/lv_port_esp32-epaper/assets/2692928/5555c319-9f4a-4c4b-9c0d-d3f5fd8f5886)
-
-```C
-/**< Function pointer to read input device data.*/
-    void (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
-    // Just update it to: 
-    bool (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
-```
-
 ### Hardware
 
 Boards ready to drive Kindle displays ED060XC3 https://www.tindie.com/search/?q=kindle the one at half the price does not have TMA445 touch connectors. It’s easy to add a 8 pin adapter to existing GPIO headers and connect the touch though if you want to go for the first revision 1.0 of the PCB
@@ -88,3 +77,15 @@ Make sure the right target is selected:
 
 
 
+### Small fix to avoid forking LVGL
+
+DEPRECATED. No need to make this. It was necessary in LVGL 8.3
+
+![update from read_cb function](https://github.com/martinberlin/lv_port_esp32-epaper/assets/2692928/5555c319-9f4a-4c4b-9c0d-d3f5fd8f5886)
+
+```C
+/**< Function pointer to read input device data.*/
+    void (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
+    // Just update it to: 
+    bool (*read_cb)(struct _lv_indev_drv_t * indev_drv, lv_indev_data_t * data);
+```
